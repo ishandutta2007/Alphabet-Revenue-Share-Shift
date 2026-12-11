@@ -3,18 +3,20 @@
 <div align="center">
 
   <!-- Dynamic SVG Banner -->
-  <img src="./assets/alphabet_tapered_ribbons.png" alt="Coding_LOOPs Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Coding_LOOPs Banner" width="100%" />
 
   <br /><br />
 
   <!-- Badges Section (Left Badges + Core Badges + Right Follower Badge) -->
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Coding_LOOPs/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Coding_LOOPs?style=for-the-badge&color=gold&logo=github" alt="Stars"/></a>
-  <a href="https://github.com/ishandutta2007/Coding_LOOPs/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Coding_LOOPs?style=for-the-badge&color=blue&logo=github" alt="Forks"/></a>
-  <a href="https://github.com/ishandutta2007/Coding_LOOPs/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Coding_LOOPs?style=for-the-badge&color=green" alt="License"/></a>
+  <a href="https://github.com/ishandutta2007/Alphabet-Revenue-Share-Shift/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Alphabet-Revenue-Share-Shift?style=for-the-badge&color=gold&logo=github" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Alphabet-Revenue-Share-Shift/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Alphabet-Revenue-Share-Shift?style=for-the-badge&color=blue&logo=github" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Alphabet-Revenue-Share-Shift/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Alphabet-Revenue-Share-Shift?style=for-the-badge&color=green" alt="License"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
+  <br /><br />
+  <img src="./assets/alphabet_tapered_ribbons.png" alt="Coding_LOOPs Banner" width="100%" />
   <br /><br />
 
   <p align="center">
