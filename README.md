@@ -34,3 +34,21 @@
 
 </div>
 
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Alphabet-Revenue-Share-Shift&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Alphabet-Revenue-Share-Shift&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Alphabet-Revenue-Share-Shift**! If you found this project helpful or insightful, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** it to build upon or customize
+- 📢 **Sharing** it with your network
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+
