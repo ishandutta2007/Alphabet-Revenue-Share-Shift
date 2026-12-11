@@ -3,7 +3,7 @@
 <div align="center">
 
   <!-- Dynamic SVG Banner -->
-  <img src="./assets/banner.svg" alt="Coding_LOOPs Banner" width="100%" />
+  <img src="./assets/banner.svg" alt="Alphabet Revenue Share Shift Banner" width="100%" />
 
   <br /><br />
 

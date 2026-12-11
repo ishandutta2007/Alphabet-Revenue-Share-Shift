@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Alphabet Revenue Share Shift Banner">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0B1324" />
+    </linearGradient>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" />
+    </pattern>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="glow-blue" cx="20%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#4285F4" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-green" cx="82%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#34A853" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#34A853" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="55%" cy="20%" r="35%">
+      <stop offset="0%" stop-color="#FBBC05" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FBBC05" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Flow Gradients -->
+    <linearGradient id="flow-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#4285F4" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#34A853" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="flow-red" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA4335" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#EA4335" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FBBC05" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="flow-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34A853" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#34A853" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#4285F4" stop-opacity="0.25" />
+    </linearGradient>
+
+    <!-- Title Backdrop Scrim so foreground text always stays legible -->
+    <radialGradient id="text-scrim" cx="50%" cy="46%" r="45%">
+      <stop offset="0%" stop-color="#090D16" stop-opacity="0.88" />
+      <stop offset="70%" stop-color="#090D16" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000000" flood-opacity="0.7" />
+    </filter>
+  </defs>
+
+  <!-- 1. Base Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bg-grad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glow-blue)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glow-green)" />
+  <rect width="1200" height="320" rx="16" fill="url(#glow-amber)" />
+
+  <!-- 2. Dynamic / Animated Background Sankey Flows -->
+  <g id="background-flows" opacity="0.75">
+    <!-- Static subtle base ribbons -->
+    <path d="M -40 90 C 300 90, 420 210, 760 190 C 960 178, 1080 110, 1240 110" fill="none" stroke="url(#flow-blue)" stroke-width="18" stroke-linecap="round" opacity="0.28" />
+    <path d="M -40 230 C 280 230, 460 120, 780 140 C 980 152, 1080 220, 1240 220" fill="none" stroke="url(#flow-red)" stroke-width="14" stroke-linecap="round" opacity="0.25" />
+    <path d="M -40 160 C 320 160, 480 250, 820 240 C 1000 234, 1100 160, 1240 160" fill="none" stroke="url(#flow-green)" stroke-width="12" stroke-linecap="round" opacity="0.25" />
+
+    <!-- Animated flowing dashes -->
+    <path d="M -40 90 C 300 90, 420 210, 760 190 C 960 178, 1080 110, 1240 110" fill="none" stroke="#60A5FA" stroke-width="3" stroke-dasharray="18 28" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="0" to="-92" dur="4s" repeatCount="indefinite" />
+    </path>
+    <path d="M -40 230 C 280 230, 460 120, 780 140 C 980 152, 1080 220, 1240 220" fill="none" stroke="#F87171" stroke-width="2.5" stroke-dasharray="14 26" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="0" to="-80" dur="5s" repeatCount="indefinite" />
+    </path>
+    <path d="M -40 160 C 320 160, 480 250, 820 240 C 1000 234, 1100 160, 1240 160" fill="none" stroke="#4ADE80" stroke-width="2.5" stroke-dasharray="16 30" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="0" to="-92" dur="4.5s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Subtle pulsing nodes on the sides -->
+    <circle cx="95" cy="90" r="5" fill="#4285F4" opacity="0.8">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.95;0.5" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="95" cy="230" r="5" fill="#EA4335" opacity="0.8">
+      <animate attributeName="r" values="4;6.5;4" dur="3.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.9;0.5" dur="3.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1105" cy="110" r="5" fill="#34A853" opacity="0.8">
+      <animate attributeName="r" values="4;7;4" dur="3.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.95;0.5" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1105" cy="220" r="5" fill="#FBBC05" opacity="0.8">
+      <animate attributeName="r" values="4;6.5;4" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.9;0.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- 3. Scrim behind foreground text for guaranteed contrast -->
+  <ellipse cx="600" cy="148" rx="490" ry="110" fill="url(#text-scrim)" />
+
+  <!-- 4. Foreground Title, Subtitle & Pills (Always on top) -->
+  <g id="foreground-text" filter="url(#soft-shadow)">
+    <!-- Accent Bar -->
+    <rect x="480" y="64" width="240" height="4" rx="2" fill="#1E293B" />
+    <rect x="480" y="64" width="60" height="4" rx="2" fill="#4285F4" />
+    <rect x="540" y="64" width="60" height="4" rx="2" fill="#EA4335" />
+    <rect x="600" y="64" width="60" height="4" rx="2" fill="#FBBC05" />
+    <rect x="660" y="64" width="60" height="4" rx="2" fill="#34A853" />
+
+    <!-- Main Title -->
+    <text x="600" y="128" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Alphabet Revenue Share Shift
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="170" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#CBD5E1" letter-spacing="0.2">
+      Visualizing Alphabet's Revenue Evolution &amp; Segment Dynamics
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(600, 224)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      <!-- Pill 1 -->
+      <rect x="-275" y="-15" width="122" height="30" rx="15" fill="#1E293B" stroke="#4285F4" stroke-width="1.2" />
+      <text x="-214" y="5" text-anchor="middle" fill="#93C5FD">Sankey Flows</text>
+
+      <!-- Pill 2 -->
+      <rect x="-137" y="-15" width="130" height="30" rx="15" fill="#1E293B" stroke="#EA4335" stroke-width="1.2" />
+      <text x="-72" y="5" text-anchor="middle" fill="#FCA5A5">Segment Shift</text>
+
+      <!-- Pill 3 -->
+      <rect x="9" y="-15" width="132" height="30" rx="15" fill="#1E293B" stroke="#FBBC05" stroke-width="1.2" />
+      <text x="75" y="5" text-anchor="middle" fill="#FDE68A">Plotly &amp; Matplotlib</text>
+
+      <!-- Pill 4 -->
+      <rect x="157" y="-15" width="118" height="30" rx="15" fill="#1E293B" stroke="#34A853" stroke-width="1.2" />
+      <text x="216" y="5" text-anchor="middle" fill="#86EFAC">Interactive</text>
+    </g>
+  </g>
+
+  <!-- Subtle Outer Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="#334155" stroke-width="1.5" stroke-opacity="0.6" />
+</svg>
